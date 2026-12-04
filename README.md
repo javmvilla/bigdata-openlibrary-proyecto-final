@@ -132,7 +132,7 @@ psql -P pager=off -v ON_ERROR_STOP=1 -f sql/optimizacion.sql
 - `etl/prueba_estados.py`: prueba controlada.
 - `sql/consultas_propias.sql`: cinco consultas analíticas.
 - `sql/planes_lectura.sql` y `sql/optimizacion.sql`: experimento de índices.
-- `proyecto_final/informe.pdf`: informe del caso C.
+- `proyecto_final/Informe_Proyecto.pdf`: informe del caso C.
 
 Los resultados descritos corresponden a la ejecución del 2 de diciembre de 2026. Para comprobar reproducibilidad, seguir el procedimiento anterior en una copia limpia del repositorio, verificando los conteos y la integridad. Los tiempos de ejecución pueden variar según el entorno y el orden de ejecución.
 

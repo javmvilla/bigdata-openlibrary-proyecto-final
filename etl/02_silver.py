@@ -155,6 +155,7 @@ def limpiar_lectura(spark):
         ("edicion_invalida", F.col("edicion_clave").isNotNull()
          & ~F.col("edicion_clave").rlike(r"^/books/OL\d+M$")),
         ("estado_vacio", F.coalesce(F.trim(F.col("estado")) == "", F.lit(True))),
+        ("estado_invalido", ~F.trim("estado").isin("Already Read", "Currently Reading", "Stopped Reading", "Want to Read")),
         ("fecha_invalida", F.expr("try_cast(fecha as date)").isNull()),
     ])
     limpio = df.filter(F.col("motivo").isNull()).select(
